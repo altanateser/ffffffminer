@@ -1,0 +1,28 @@
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+out/
+
+# macOS
+.DS_Store
+
+# Python (the local test target)
+__pycache__/
+*.pyc
+
+# Java
+*.class
+hs_err_pid*
+replay_pid*
+
+# Extension runtime data - never commit a user's findings or settings
+.ffffffminer/
+*.local.properties

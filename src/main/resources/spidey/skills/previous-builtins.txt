@@ -1,0 +1,7 @@
+# Built-in skill versions spidEy shipped before it kept a manifest of what it copied.
+# A file in the user's skills directory matching one of these is an untouched old copy,
+# not an edit, so it is safe to replace with the current built-in.
+# Format: <sha256> <filename>
+1e839f970f0ff09063f9471d2dd6c00bfc4ce44fd73a597acbd8cb2105ec7102 cors.md
+42b27fc6dab5a0599e067351bc22c70093be0c32cd96bb29c62b66da509a3710 ssrf.md
+a9c8150aaf8f01f391e8ebd619f24c6c7315d816b3621f04e42576340e2a1073 path-traversal.md

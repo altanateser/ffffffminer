@@ -1,0 +1,77 @@
+ffffffminer
+Copyright 2026 altanateser
+
+This product's own source code is licensed under the MIT License; see LICENSE. The
+third-party components listed below are bundled with it and remain under their own
+licences, which this file records.
+
+This product is an independent reimplementation, on the Burp Montoya API, of the
+functionality of two Burp Suite extensions. It contains no source code from either,
+but its behaviour is derived from studying them, and it bundles wordlist data taken
+verbatim from one of them.
+
+------------------------------------------------------------------------------
+param-miner
+------------------------------------------------------------------------------
+Copyright 2016 PortSwigger Web Security
+Copyright 2016 James Kettle <albinowax@gmail.com>
+https://github.com/PortSwigger/param-miner
+Licensed under the Apache License, Version 2.0
+
+The following files under src/main/resources/wordlists/ are copied verbatim from
+that project's resources/ directory and are covered by its licence:
+
+    params.gz           curated parameter names
+    headers.gz          HTTP header names
+    boring_headers.gz   header names excluded by default
+    wafparams.gz        names that commonly trigger WAFs
+    functions.gz        PHP function names
+
+The bucketed binary-search parameter discovery technique, the response-diffing
+approach it depends on, and the web cache poisoning research the cache scans are
+based on are all the work of James Kettle and PortSwigger.
+
+------------------------------------------------------------------------------
+js-miner
+------------------------------------------------------------------------------
+Copyright Mina M. Edwar (minamo7sen)
+https://github.com/PortSwigger/js-miner
+Licensed under the Apache License, Version 2.0
+
+The static-file analysis feature set - secrets, subdomains, cloud URLs, endpoints,
+dependency confusion, source map reconstruction and static file dumping - is
+derived from that project's design.
+
+------------------------------------------------------------------------------
+Public Suffix List
+------------------------------------------------------------------------------
+Mozilla Foundation
+https://publicsuffix.org/
+Licensed under the Mozilla Public License, Version 2.0
+
+Bundled to determine registrable domains correctly, including multi-label public
+suffixes such as .co.uk.
+
+------------------------------------------------------------------------------
+Third-party libraries
+------------------------------------------------------------------------------
+RE2/J
+Copyright the Go authors and the RE2/J authors
+https://github.com/google/re2j
+Licensed under the Go license (BSD-3-Clause style)
+
+Bundled and relocated to com.ffffff.miner.shaded.re2j.
+
+------------------------------------------------------------------------------
+Apache License, Version 2.0
+------------------------------------------------------------------------------
+Licensed under the Apache License, Version 2.0 (the "License"); you may not use
+these files except in compliance with the License. You may obtain a copy of the
+License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software distributed
+under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR
+CONDITIONS OF ANY KIND, either express or implied. See the License for the
+specific language governing permissions and limitations under the License.
